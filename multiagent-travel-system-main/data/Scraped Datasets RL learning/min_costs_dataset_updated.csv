@@ -1,0 +1,26 @@
+City,Min Activity Cost,Min Hotel Cost,Min Restaurant Cost,Min Total Cost per Day
+Aberdeen,15,25,24,64
+Belfast,18,28,19,65
+Birmingham,17,31,17,65
+Brighton,17,25,19,61
+Bristol,15,28,15,58
+Cambridge,18,28,15,61
+Cardiff,19,27,22,68
+Coventry,15,25,78,118
+Dundee,15,29,82,126
+Edinburgh,19,27,16,62
+Glasgow,15,26,15,56
+Inverness,19,32,84,135
+Leeds,15,28,17,60
+Leicester,15,32,17,64
+Liverpool,15,29,22,66
+London,15,36,16,67
+Manchester,16,26,15,57
+Newcastle,15,25,16,56
+Nottingham,15,34,32,81
+Oxford,15,32,22,69
+Reading,16,30,93,139
+Sheffield,18,27,18,63
+Southampton,15,25,15,55
+Swansea,17,36,21,74
+York,15,31,81,127

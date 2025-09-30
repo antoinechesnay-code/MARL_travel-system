@@ -1,0 +1,126 @@
+City,Activity,Location Coordinates,Cost,Rating
+London,River Quest Journey in London,"(50.695775, 0.846207)",81,4.0
+London,Historic Trail Journey in London,"(56.011456, -6.911865)",19,3.0
+London,Secret Escape Voyage in London,"(50.605216, -2.386963)",48,4.5
+London,Mystery Hunt Voyage in London,"(57.500469, 1.505137)",82,3.0
+London,Secret Escape Voyage in London,"(54.955527, -5.73717)",13,4.0
+Manchester,Garden Walk Journey in Manchester,"(50.894597, -3.810992)",73,4.0
+Manchester,Skyline Tour Journey in Manchester,"(55.906215, 1.328972)",78,3.0
+Manchester,River Quest Voyage in Manchester,"(50.562246, -1.056847)",53,3.5
+Manchester,Castle Explore Experience in Manchester,"(50.522993, -1.10577)",33,5.0
+Manchester,Urban Adventure Expedition in Manchester,"(53.234068, -4.554641)",76,5.0
+Birmingham,Skyline Tour Expedition in Birmingham,"(53.432012, -2.867516)",92,4.5
+Birmingham,Mystery Hunt Experience in Birmingham,"(52.936197, -4.676701)",51,3.5
+Birmingham,River Quest Tour in Birmingham,"(56.010495, -1.420109)",60,4.0
+Birmingham,Festival of Lights Tour in Birmingham,"(52.058806, -2.543228)",83,4.5
+Birmingham,Mystery Hunt Journey in Birmingham,"(52.655381, -3.264977)",72,5.0
+Edinburgh,River Quest Expedition in Edinburgh,"(54.840402, -3.745049)",57,3.5
+Edinburgh,Historic Trail Experience in Edinburgh,"(54.380687, 0.58353)",98,4.0
+Edinburgh,Secret Escape Experience in Edinburgh,"(53.587138, -1.871327)",69,4.5
+Edinburgh,Skyline Tour Expedition in Edinburgh,"(54.992874, 1.255414)",48,3.5
+Edinburgh,Festival of Lights Voyage in Edinburgh,"(56.790045, -6.580286)",76,5.0
+Glasgow,Secret Escape Voyage in Glasgow,"(53.772108, -2.515204)",99,4.0
+Glasgow,Secret Escape Journey in Glasgow,"(57.609095, 1.661943)",11,4.5
+Glasgow,Historic Trail Journey in Glasgow,"(50.074816, 0.567001)",87,4.0
+Glasgow,River Quest Expedition in Glasgow,"(50.813261, -5.491873)",65,4.0
+Glasgow,Secret Escape Expedition in Glasgow,"(55.067014, -6.659647)",99,4.5
+Liverpool,Castle Explore Expedition in Liverpool,"(54.345872, -5.268316)",12,4.0
+Liverpool,Secret Escape Voyage in Liverpool,"(51.817127, -4.082223)",73,3.5
+Liverpool,Historic Trail Voyage in Liverpool,"(56.786199, 0.745117)",30,3.5
+Liverpool,Historic Trail Journey in Liverpool,"(56.996926, -5.826203)",20,3.5
+Liverpool,Skyline Tour Tour in Liverpool,"(57.160262, -6.14883)",41,4.5
+Bristol,Art Crawl Experience in Bristol,"(51.728752, 0.433967)",28,5.0
+Bristol,Secret Escape Journey in Bristol,"(53.87744, -1.56138)",94,3.5
+Bristol,Mystery Hunt Expedition in Bristol,"(54.970439, -3.52285)",91,4.5
+Bristol,River Quest Tour in Bristol,"(57.502099, 0.591019)",39,4.0
+Bristol,Art Crawl Tour in Bristol,"(54.800312, 0.009029)",91,4.0
+Leeds,Skyline Tour Expedition in Leeds,"(54.143971, -0.400339)",28,3.5
+Leeds,Historic Trail Journey in Leeds,"(55.84457, -4.89748)",54,4.5
+Leeds,Castle Explore Experience in Leeds,"(54.773958, -1.644207)",79,3.5
+Leeds,River Quest Expedition in Leeds,"(55.847658, 0.026546)",69,4.0
+Leeds,Mystery Hunt Tour in Leeds,"(53.711058, -6.458312)",57,3.5
+Sheffield,Secret Escape Tour in Sheffield,"(52.775884, -0.582979)",46,3.0
+Sheffield,Art Crawl Journey in Sheffield,"(54.13181, -3.403307)",23,3.5
+Sheffield,Castle Explore Voyage in Sheffield,"(57.254233, -2.204235)",86,3.0
+Sheffield,Mystery Hunt Expedition in Sheffield,"(56.866293, -4.305272)",84,4.5
+Sheffield,Castle Explore Tour in Sheffield,"(51.61776, -5.183093)",45,4.0
+Newcastle,Historic Trail Voyage in Newcastle,"(56.080098, 1.977696)",14,5.0
+Newcastle,Skyline Tour Tour in Newcastle,"(50.517761, -1.362183)",26,4.0
+Newcastle,Urban Adventure Journey in Newcastle,"(57.562775, 1.061405)",91,4.5
+Newcastle,River Quest Expedition in Newcastle,"(51.721459, -5.213756)",83,4.0
+Newcastle,Mystery Hunt Voyage in Newcastle,"(55.629516, -1.496159)",57,4.0
+Nottingham,Historic Trail Journey in Nottingham,"(53.426886, -0.753995)",53,4.5
+Nottingham,River Quest Expedition in Nottingham,"(55.850147, -0.985968)",98,3.5
+Nottingham,Urban Adventure Voyage in Nottingham,"(51.368313, 1.745939)",64,3.5
+Nottingham,Skyline Tour Voyage in Nottingham,"(51.439501, -0.958591)",58,3.0
+Nottingham,Festival of Lights Tour in Nottingham,"(57.509596, -1.815173)",95,3.0
+Leicester,Castle Explore Expedition in Leicester,"(55.708597, -6.17461)",72,5.0
+Leicester,Garden Walk Voyage in Leicester,"(52.578633, -3.123036)",58,3.5
+Leicester,Secret Escape Tour in Leicester,"(52.733282, -1.964066)",49,4.0
+Leicester,Garden Walk Journey in Leicester,"(51.299735, -0.832965)",30,4.0
+Leicester,Garden Walk Experience in Leicester,"(54.946177, -1.360965)",50,5.0
+Southampton,Skyline Tour Tour in Southampton,"(54.510257, 1.084092)",42,4.5
+Southampton,Castle Explore Tour in Southampton,"(50.31056, -1.771186)",73,3.5
+Southampton,Secret Escape Journey in Southampton,"(51.092313, 0.316479)",53,4.0
+Southampton,Urban Adventure Expedition in Southampton,"(50.0832, -2.850906)",48,5.0
+Southampton,Garden Walk Expedition in Southampton,"(56.18512, -2.665101)",85,4.5
+Cardiff,Historic Trail Voyage in Cardiff,"(56.93303, -6.513002)",19,4.5
+Cardiff,Skyline Tour Journey in Cardiff,"(53.964023, -5.929383)",70,4.0
+Cardiff,Art Crawl Voyage in Cardiff,"(53.413684, -6.639163)",30,4.0
+Cardiff,Urban Adventure Tour in Cardiff,"(52.204603, -1.640204)",46,3.5
+Cardiff,Mystery Hunt Experience in Cardiff,"(57.220572, -1.729624)",52,3.0
+Belfast,Historic Trail Tour in Belfast,"(54.869745, -1.707118)",47,3.5
+Belfast,Garden Walk Voyage in Belfast,"(57.958986, -2.180027)",13,3.5
+Belfast,River Quest Journey in Belfast,"(52.360424, 0.41417)",96,3.0
+Belfast,Historic Trail Voyage in Belfast,"(56.573811, -2.598192)",76,3.5
+Belfast,River Quest Voyage in Belfast,"(56.701122, 1.722986)",29,4.0
+Brighton,River Quest Experience in Brighton,"(56.0793, -1.226477)",30,3.5
+Brighton,River Quest Expedition in Brighton,"(56.302913, 0.41934)",10,5.0
+Brighton,Festival of Lights Tour in Brighton,"(53.48727, -3.936253)",95,3.5
+Brighton,Historic Trail Voyage in Brighton,"(50.34352, -6.389811)",95,4.0
+Brighton,Historic Trail Journey in Brighton,"(56.594093, 0.727003)",59,4.0
+Cambridge,Historic Trail Tour in Cambridge,"(55.721045, -1.471899)",63,4.5
+Cambridge,Mystery Hunt Expedition in Cambridge,"(53.447797, 1.493865)",19,3.5
+Cambridge,Secret Escape Tour in Cambridge,"(51.92175, -0.033165)",84,4.5
+Cambridge,Mystery Hunt Expedition in Cambridge,"(57.37526, -4.515266)",11,4.0
+Cambridge,Festival of Lights Tour in Cambridge,"(55.822865, -0.800524)",50,5.0
+Oxford,Historic Trail Tour in Oxford,"(55.987362, -4.800147)",19,3.5
+Oxford,Secret Escape Experience in Oxford,"(53.712309, -1.601281)",28,4.0
+Oxford,Mystery Hunt Experience in Oxford,"(54.711233, -1.692334)",15,4.5
+Oxford,Castle Explore Experience in Oxford,"(55.49413, -4.439346)",55,4.5
+Oxford,River Quest Voyage in Oxford,"(51.978347, -6.34118)",47,3.0
+York,River Quest Experience in York,"(54.645237, -4.145416)",67,5.0
+York,River Quest Tour in York,"(52.105958, -4.64374)",33,3.0
+York,Urban Adventure Expedition in York,"(55.017917, -5.278711)",54,4.0
+York,Skyline Tour Voyage in York,"(52.109616, -5.949124)",83,4.0
+York,Art Crawl Tour in York,"(56.30251, -1.405734)",99,3.5
+Aberdeen,River Quest Voyage in Aberdeen,"(51.724229, -4.528714)",19,3.5
+Aberdeen,Festival of Lights Experience in Aberdeen,"(55.216024, -0.83965)",93,3.0
+Aberdeen,Festival of Lights Expedition in Aberdeen,"(54.34787, -4.652302)",12,4.5
+Aberdeen,River Quest Expedition in Aberdeen,"(57.553879, -6.943993)",63,4.5
+Aberdeen,River Quest Journey in Aberdeen,"(51.463158, -1.684596)",29,3.5
+Inverness,River Quest Voyage in Inverness,"(57.282911, 1.975865)",56,4.5
+Inverness,River Quest Experience in Inverness,"(53.137081, -2.97076)",21,4.5
+Inverness,River Quest Expedition in Inverness,"(53.595692, -6.053163)",76,4.5
+Inverness,Mystery Hunt Voyage in Inverness,"(52.730919, 0.425387)",34,3.5
+Inverness,Castle Explore Expedition in Inverness,"(50.972589, 1.94622)",73,5.0
+Swansea,Historic Trail Voyage in Swansea,"(50.465785, -5.926547)",41,4.5
+Swansea,Historic Trail Journey in Swansea,"(50.816702, -6.968965)",42,4.0
+Swansea,Skyline Tour Expedition in Swansea,"(52.673191, -4.624302)",31,4.5
+Swansea,Castle Explore Tour in Swansea,"(52.399565, -0.147577)",20,3.5
+Swansea,Mystery Hunt Journey in Swansea,"(52.077117, 1.058277)",91,4.0
+Dundee,River Quest Experience in Dundee,"(55.75155, -2.579332)",85,4.5
+Dundee,Historic Trail Tour in Dundee,"(54.352283, 1.90052)",100,4.0
+Dundee,Festival of Lights Experience in Dundee,"(55.277622, 0.138893)",18,4.0
+Dundee,Art Crawl Tour in Dundee,"(55.194429, -6.593315)",91,4.5
+Dundee,River Quest Voyage in Dundee,"(56.769756, -2.114735)",26,5.0
+Coventry,Garden Walk Experience in Coventry,"(52.144896, -0.210266)",35,3.5
+Coventry,Garden Walk Experience in Coventry,"(56.316937, 0.972273)",49,3.0
+Coventry,Garden Walk Voyage in Coventry,"(50.417363, -4.429268)",74,4.0
+Coventry,Festival of Lights Voyage in Coventry,"(53.294967, -3.140278)",63,3.5
+Coventry,Castle Explore Journey in Coventry,"(53.738142, -5.458351)",83,4.5
+Reading,Skyline Tour Experience in Reading,"(53.842441, 0.061579)",57,4.5
+Reading,Castle Explore Expedition in Reading,"(50.018954, -3.577966)",25,3.5
+Reading,River Quest Voyage in Reading,"(54.968695, -4.155587)",94,4.0
+Reading,Mystery Hunt Tour in Reading,"(51.056505, -3.4873)",65,4.5
+Reading,Festival of Lights Voyage in Reading,"(57.544867, -2.354954)",11,4.0

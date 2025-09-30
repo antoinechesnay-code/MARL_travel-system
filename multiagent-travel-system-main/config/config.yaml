@@ -1,0 +1,210 @@
+# Travel Recommendation System Configuration
+
+# Environment Configuration
+environment:
+  data_paths:
+    restaurants: "data/restaurants.csv"
+    hotels: "data/hotels.csv"
+    activities: "data/activities.csv"
+    min_cost_data: "data/UK_Min_Cost_Per_Day.csv"
+  
+  discretization:
+    budget_bin_edges: [0, 500, 1000, 2000, 3000, 5000, 10000]
+    days_bin_edges: [0, 2, 4, 7, 10, 14, 30]
+
+# Agent Configuration
+agents:
+  central_agent:
+    n_actions: 12
+    alpha: 0.1
+    gamma: 0.9
+    epsilon: 0.2
+    allocation_strategies:
+      - [0.3, 0.5, 0.2]     # Accommodation-focused
+      - [0.4, 0.4, 0.2]     # Balanced food and accommodation
+      - [0.2, 0.4, 0.4]     # Experience-focused (activities)
+      - [0.4, 0.3, 0.3]     # Food-focused
+      - [0.33, 0.33, 0.34]  # Perfectly balanced
+      - [0.35, 0.35, 0.3]   # Balanced with slight food/hotel priority
+      - [0.3, 0.35, 0.35]   # Balanced with slight hotel/activity priority
+      - [0.45, 0.25, 0.3]   # Food-heavy allocation
+      - [0.5, 0.35, 0.15]   # Hotel and food heavy
+      - [0.4, 0.45, 0.15]   # Hotel focused (for expensive cities)
+      - [0.3, 0.3, 0.4]     # Activity focused (for tourism cities)
+      - [0.25, 0.4, 0.35]   # Hotel and activity focused
+  
+  specialized_agents:
+    n_actions: 3
+    alpha: 0.1
+    gamma: 0.9
+    epsilon: 0.2
+
+# Training Configuration
+training:
+  episodes: 100
+  budget_range: [500, 3000]
+  days_range: [2, 10]
+  epsilon_decay:
+    initial: 0.3
+    minimum: 0.05
+    decay_rate: 0.98
+  
+  model_save_directory: "trained_models"
+  plot_generation: true
+  progress_report_interval: 10
+
+# LLM Configuration
+llm:
+  model_name: "gpt-3.5-turbo"
+  temperature: 0.5
+  max_tokens: 500
+  timeout: 30
+  retry_attempts: 3
+  
+  prompts:
+    travel_itinerary: |
+      You are a travel agent. Provide a concise 2-3 paragraph itinerary based on the following data.
+
+      Destination: {city}
+      Duration: {days} days
+      Total Budget: ${budget}
+      Total Cost: ${total_cost}
+
+      Accommodation:
+      {hotel_name} - ${hotel_cost}/night, Rating: {hotel_rating}/5
+
+      Recommended Restaurants:
+      {food_options}
+
+      Recommended Activities:
+      {activity_options}
+
+      Give a small weather summary of the location if we have time.
+      Your itinerary:
+    
+    budget_warning: |
+      You are a travel planner assistant. The user has provided a budget that is too low for their destination. 
+      Provide a polite and helpful response explaining that their budget is insufficient.
+
+      Destination: {city}
+      Budget: ${budget}
+      Duration: {days} days
+      Minimum budget required: ${min_required} (${min_per_day} per day)
+      Suggested alternatives: {suggested_cities}
+
+      Your response:
+
+# Rewards Configuration
+rewards:
+  budget_utilization:
+    target: 0.9
+    overspend_penalty_multiplier: 2.0
+    linear_reward_multiplier: 5.0
+  
+  central_agent:
+    budget_weight: 0.5
+    allocation_effectiveness_weight: 0.25
+    hotel_found_weight: 0.25
+    reallocation_penalty: -2.0
+    no_hotel_penalty: -4.0
+  
+  food_agent:
+    quality_weight: 0.3
+    variety_weight: 0.2
+    budget_weight: 0.5
+    max_recommendations: 7
+    budget_reward_multiplier: 3.0
+  
+  hotel_agent:
+    quality_weight: 0.3
+    budget_weight: 0.5
+    no_reallocation_bonus_weight: 0.2
+    no_hotel_penalty: -4.0
+    budget_reward_multiplier: 3.0
+  
+  activity_agent:
+    quality_weight: 0.3
+    variety_weight: 0.2
+    budget_weight: 0.5
+    max_recommendations: 10
+    budget_reward_multiplier: 3.0
+  
+  utilization_bonus:
+    high_threshold: 0.85
+    high_bonus: 2.0
+    medium_threshold: 0.7
+    medium_bonus: 1.0
+
+# Budget Redistribution Configuration
+budget_redistribution:
+  utilization_threshold: 0.9
+  minimum_remaining_budget: 20
+  activity_allocation_ratio: 0.7
+  food_allocation_ratio: 0.3
+  small_budget_threshold: 5
+
+# Data Validation Configuration
+validation:
+  required_columns:
+    restaurants: ["City", "Restaurant", "Cost", "Rating"]
+    hotels: ["City", "Hotel", "Cost", "Rating"]
+    activities: ["City", "Activity", "Cost", "Rating"]
+    min_costs: ["City", "Min Activity Cost", "Min Hotel Cost", "Min Restaurant Cost", "Min Total Cost per Day"]
+  
+  data_types:
+    Cost: "float64"
+    Rating: "float64"
+  
+  value_ranges:
+    Cost: [0, 10000]
+    Rating: [0, 5]
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_handler:
+    enabled: true
+    filename: "logs/travel_rec.log"
+    max_bytes: 10485760  # 10MB
+    backup_count: 5
+  console_handler:
+    enabled: true
+    level: "INFO"
+
+# Caching Configuration
+caching:
+  enabled: true
+  cache_directory: "cache"
+  ttl_seconds: 3600  # 1 hour
+  max_cache_size_mb: 100
+
+# Security Configuration
+security:
+  api_rate_limiting:
+    enabled: true
+    max_requests_per_minute: 60
+    max_requests_per_hour: 1000
+  
+  input_validation:
+    max_budget: 100000
+    max_days: 365
+    min_budget: 1
+    min_days: 1
+  
+  api_key_validation:
+    required_keys: ["OPENAI_API_KEY"]
+    validate_on_startup: true
+
+# Testing Configuration
+testing:
+  test_data_directory: "tests/test_data"
+  coverage_threshold: 80
+  test_cities: ["London", "Manchester", "Birmingham"]
+  test_scenarios:
+    low_budget: [100, 500]
+    medium_budget: [500, 2000]
+    high_budget: [2000, 5000]
+    short_trip: [1, 3]
+    medium_trip: [4, 7]
+    long_trip: [8, 14]

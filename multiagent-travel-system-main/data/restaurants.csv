@@ -1,0 +1,126 @@
+City,Restaurant,Location Coordinates,Cost,Cuisine Type,Rating
+London,Mermaid's Grotto of London,"(57.605714, -0.412055)",20,Chinese,3.5
+London,Pirate's Plate of London,"(50.799799, -2.86676)",11,American,3.5
+London,Wizard's Table of London,"(50.164676, 1.729189)",79,Mexican,3.5
+London,Dragon's Nook of London,"(57.937692, -1.442666)",39,Mexican,3.5
+London,Elf Grove Eatery of London,"(52.329833, -1.493324)",25,American,5.0
+Manchester,Knight's Feast of Manchester,"(53.64856, 0.066584)",58,American,4.5
+Manchester,Knight's Feast of Manchester,"(53.734103, 0.739464)",50,Chinese,4.0
+Manchester,Pirate's Plate of Manchester,"(57.591084, 1.690688)",26,Indian,4.0
+Manchester,Unicorn's Corner of Manchester,"(51.847151, -4.830771)",61,American,4.0
+Manchester,Unicorn's Corner of Manchester,"(51.386917, -3.480455)",25,American,4.0
+Birmingham,Pirate's Plate of Birmingham,"(51.663533, -1.890697)",18,Indian,5.0
+Birmingham,Fairy Lights Cafe of Birmingham,"(53.161202, 1.33993)",52,Mexican,3.5
+Birmingham,Dragon's Nook of Birmingham,"(52.602643, -3.501904)",34,Chinese,4.5
+Birmingham,Knight's Feast of Birmingham,"(52.247476, -2.115735)",11,Chinese,5.0
+Birmingham,Knight's Feast of Birmingham,"(50.125091, -3.189387)",10,American,4.0
+Edinburgh,Fairy Lights Cafe of Edinburgh,"(56.523691, -0.638284)",54,British,5.0
+Edinburgh,Knight's Feast of Edinburgh,"(57.410407, -1.140307)",73,Italian,4.5
+Edinburgh,Elf Grove Eatery of Edinburgh,"(50.763281, -3.662636)",29,Chinese,4.5
+Edinburgh,Dragon's Nook of Edinburgh,"(57.097702, -2.750066)",19,Mexican,5.0
+Edinburgh,Dwarven Deli of Edinburgh,"(54.490218, -0.061295)",55,British,4.5
+Glasgow,Knight's Feast of Glasgow,"(50.887127, -3.045971)",55,Italian,4.0
+Glasgow,Pirate's Plate of Glasgow,"(55.564129, -5.746017)",51,Chinese,4.5
+Glasgow,Elf Grove Eatery of Glasgow,"(51.830385, -6.307181)",56,British,3.5
+Glasgow,Knight's Feast of Glasgow,"(54.994832, -4.339297)",10,Mexican,4.0
+Glasgow,Elf Grove Eatery of Glasgow,"(53.33208, 0.949522)",64,Indian,3.5
+Liverpool,Mermaid's Grotto of Liverpool,"(52.544028, -6.009533)",10,British,4.0
+Liverpool,Dwarven Deli of Liverpool,"(56.885845, -6.937431)",68,British,4.0
+Liverpool,Goblin's Grub of Liverpool,"(55.539488, -4.575289)",77,British,4.0
+Liverpool,Pirate's Plate of Liverpool,"(54.464816, -3.365474)",23,Italian,4.0
+Liverpool,Pirate's Plate of Liverpool,"(52.014258, -2.524763)",13,Chinese,4.0
+Bristol,Dragon's Nook of Bristol,"(52.134248, 1.789535)",75,Mexican,3.5
+Bristol,Elf Grove Eatery of Bristol,"(57.266127, -4.843943)",35,Chinese,4.0
+Bristol,Fairy Lights Cafe of Bristol,"(54.423145, -1.665729)",54,British,4.0
+Bristol,Pirate's Plate of Bristol,"(55.825731, -3.689952)",74,Indian,4.5
+Bristol,Elf Grove Eatery of Bristol,"(56.531455, 0.185106)",17,American,4.5
+Leeds,Elf Grove Eatery of Leeds,"(50.326201, -1.681964)",42,American,3.5
+Leeds,Wizard's Table of Leeds,"(56.476008, -3.862006)",53,American,5.0
+Leeds,Wizard's Table of Leeds,"(53.093883, 1.43057)",19,British,4.0
+Leeds,Goblin's Grub of Leeds,"(51.672573, -2.126968)",34,British,3.5
+Leeds,Mermaid's Grotto of Leeds,"(56.537778, -2.003193)",79,Italian,3.5
+Sheffield,Goblin's Grub of Sheffield,"(57.723355, -1.975359)",67,British,3.5
+Sheffield,Knight's Feast of Sheffield,"(55.602863, 0.61995)",63,Mexican,5.0
+Sheffield,Fairy Lights Cafe of Sheffield,"(56.807428, 1.420715)",75,Mexican,4.5
+Sheffield,Knight's Feast of Sheffield,"(52.978262, 1.461201)",16,Chinese,4.0
+Sheffield,Unicorn's Corner of Sheffield,"(53.88491, -2.964183)",20,Italian,3.5
+Newcastle,Knight's Feast of Newcastle,"(51.897993, -4.071403)",75,British,4.5
+Newcastle,Dragon's Nook of Newcastle,"(54.340322, -2.420673)",33,Mexican,3.5
+Newcastle,Knight's Feast of Newcastle,"(57.831143, -2.619321)",78,British,4.0
+Newcastle,Goblin's Grub of Newcastle,"(54.021097, -1.807865)",66,Italian,3.5
+Newcastle,Pirate's Plate of Newcastle,"(53.993547, -1.851962)",63,Italian,3.5
+Nottingham,Pirate's Plate of Nottingham,"(57.523669, 1.585357)",12,Mexican,4.0
+Nottingham,Wizard's Table of Nottingham,"(57.426549, -3.146343)",18,British,5.0
+Nottingham,Fairy Lights Cafe of Nottingham,"(52.445576, -5.281801)",16,British,3.5
+Nottingham,Fairy Lights Cafe of Nottingham,"(53.157532, 0.597918)",45,Mexican,3.5
+Nottingham,Dragon's Nook of Nottingham,"(55.369148, -3.772179)",50,British,4.0
+Leicester,Goblin's Grub of Leicester,"(55.926149, -0.726858)",47,Mexican,4.0
+Leicester,Wizard's Table of Leicester,"(52.372081, -3.221972)",37,Italian,4.5
+Leicester,Unicorn's Corner of Leicester,"(54.090739, -2.486353)",16,American,4.5
+Leicester,Fairy Lights Cafe of Leicester,"(50.406148, 0.979554)",52,American,4.5
+Leicester,Pirate's Plate of Leicester,"(54.626241, -6.67652)",18,Indian,4.5
+Southampton,Knight's Feast of Southampton,"(54.726666, -6.725498)",77,Indian,5.0
+Southampton,Knight's Feast of Southampton,"(54.296659, -4.060139)",73,Chinese,4.0
+Southampton,Wizard's Table of Southampton,"(53.658121, 0.578208)",80,American,4.0
+Southampton,Goblin's Grub of Southampton,"(55.099439, -0.465178)",18,Indian,4.5
+Southampton,Goblin's Grub of Southampton,"(50.32854, -3.410612)",44,American,4.5
+Cardiff,Mermaid's Grotto of Cardiff,"(50.202806, 1.663836)",50,Italian,4.5
+Cardiff,Dwarven Deli of Cardiff,"(51.386355, -5.592067)",23,Mexican,3.5
+Cardiff,Fairy Lights Cafe of Cardiff,"(55.281579, -4.480595)",69,Chinese,4.5
+Cardiff,Goblin's Grub of Cardiff,"(53.485383, -0.429646)",53,American,4.5
+Cardiff,Pirate's Plate of Cardiff,"(56.062769, -6.870459)",38,American,3.5
+Belfast,Wizard's Table of Belfast,"(56.843685, -0.667079)",75,Indian,5.0
+Belfast,Unicorn's Corner of Belfast,"(53.787774, -5.441183)",24,Chinese,4.0
+Belfast,Mermaid's Grotto of Belfast,"(57.593166, 0.980123)",75,Indian,4.5
+Belfast,Elf Grove Eatery of Belfast,"(54.008319, -2.145603)",15,American,4.5
+Belfast,Dragon's Nook of Belfast,"(55.139354, -6.761398)",62,British,5.0
+Brighton,Unicorn's Corner of Brighton,"(53.105359, -1.210406)",17,Chinese,4.5
+Brighton,Elf Grove Eatery of Brighton,"(53.088821, 1.650715)",28,British,3.5
+Brighton,Knight's Feast of Brighton,"(51.716713, -3.604668)",10,British,4.5
+Brighton,Dragon's Nook of Brighton,"(50.569509, -4.129219)",32,Indian,3.5
+Brighton,Fairy Lights Cafe of Brighton,"(52.085556, -2.535663)",39,Chinese,4.0
+Cambridge,Pirate's Plate of Cambridge,"(57.019776, -0.384361)",19,Chinese,4.0
+Cambridge,Dragon's Nook of Cambridge,"(53.387768, -1.883317)",49,Italian,4.5
+Cambridge,Dwarven Deli of Cambridge,"(52.976145, -0.012283)",65,Mexican,4.5
+Cambridge,Elf Grove Eatery of Cambridge,"(53.431952, -0.24216)",15,British,3.5
+Cambridge,Fairy Lights Cafe of Cambridge,"(54.27462, -2.530949)",13,Mexican,4.0
+Oxford,Dwarven Deli of Oxford,"(53.113613, -6.902461)",19,British,3.5
+Oxford,Knight's Feast of Oxford,"(57.654407, -0.909071)",62,British,4.0
+Oxford,Dwarven Deli of Oxford,"(53.587564, -4.361103)",20,American,4.5
+Oxford,Mermaid's Grotto of Oxford,"(56.332632, 0.106563)",17,Chinese,4.0
+Oxford,Mermaid's Grotto of Oxford,"(57.96745, -6.49716)",53,Chinese,4.0
+York,Wizard's Table of York,"(57.749216, -0.80773)",26,American,5.0
+York,Unicorn's Corner of York,"(53.408732, -4.996812)",14,Indian,5.0
+York,Unicorn's Corner of York,"(50.65079, -6.236461)",41,Chinese,4.0
+York,Fairy Lights Cafe of York,"(57.577989, 1.87401)",66,American,4.0
+York,Knight's Feast of York,"(53.853336, -3.598112)",46,British,3.5
+Aberdeen,Goblin's Grub of Aberdeen,"(50.88958, -2.566374)",16,Indian,4.0
+Aberdeen,Mermaid's Grotto of Aberdeen,"(55.927791, -0.095246)",56,Italian,4.5
+Aberdeen,Fairy Lights Cafe of Aberdeen,"(54.66695, 1.659553)",44,American,4.0
+Aberdeen,Goblin's Grub of Aberdeen,"(54.226961, -3.072978)",31,American,5.0
+Aberdeen,Unicorn's Corner of Aberdeen,"(50.345279, 1.020288)",29,Chinese,5.0
+Inverness,Wizard's Table of Inverness,"(54.430834, 1.723723)",23,Italian,3.5
+Inverness,Dwarven Deli of Inverness,"(53.636329, -1.351977)",39,British,5.0
+Inverness,Mermaid's Grotto of Inverness,"(57.322035, 1.628322)",68,Mexican,4.0
+Inverness,Fairy Lights Cafe of Inverness,"(52.685281, -5.472881)",65,Indian,4.0
+Inverness,Dragon's Nook of Inverness,"(54.669249, -6.300388)",13,American,5.0
+Swansea,Goblin's Grub of Swansea,"(54.288771, -4.214251)",66,Chinese,4.5
+Swansea,Dwarven Deli of Swansea,"(51.065481, -6.314197)",22,Indian,4.0
+Swansea,Mermaid's Grotto of Swansea,"(54.907322, -3.235813)",80,Mexican,5.0
+Swansea,Unicorn's Corner of Swansea,"(50.210936, -3.61183)",20,Indian,5.0
+Swansea,Knight's Feast of Swansea,"(53.013912, -0.253795)",13,Mexican,5.0
+Dundee,Goblin's Grub of Dundee,"(56.70663, -2.781762)",55,Italian,3.5
+Dundee,Unicorn's Corner of Dundee,"(56.917779, 0.316109)",46,Chinese,5.0
+Dundee,Mermaid's Grotto of Dundee,"(54.681196, -0.464912)",37,Indian,4.0
+Dundee,Goblin's Grub of Dundee,"(53.604353, -5.837565)",46,Chinese,4.5
+Dundee,Dwarven Deli of Dundee,"(57.025765, -0.187008)",39,American,4.0
+Coventry,Mermaid's Grotto of Coventry,"(55.372586, -2.317231)",22,British,4.5
+Coventry,Elf Grove Eatery of Coventry,"(56.531086, 1.711764)",35,Mexican,5.0
+Coventry,Fairy Lights Cafe of Coventry,"(51.072122, -6.740956)",51,Chinese,4.5
+Coventry,Dwarven Deli of Coventry,"(56.440357, 1.12836)",68,American,5.0
+Coventry,Goblin's Grub of Coventry,"(54.719341, -3.469804)",59,British,5.0
+Reading,Knight's Feast of Reading,"(54.37957, -2.941806)",53,American,4.0
+Reading,Unicorn's Corner of Reading,"(55.581135, 0.168246)",32,Italian,4.0
+Reading,Dragon's Nook of Reading,"(53.673086, 1.820293)",14,Indian,4.0
+Reading,Unicorn's Corner of Reading,"(51.921165, -6.31723)",15,British,3.5
+Reading,Goblin's Grub of Reading,"(51.440538, -0.731487)",19,British,5.0
